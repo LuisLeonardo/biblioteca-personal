@@ -165,5 +165,20 @@
     "categoria": "Otros",
     "tipo": "articulo",
     "openalexId": "https://openalex.org/W7238769653"
+  },
+  {
+    "id": "doi:10.1080/01603477.2026.2737947",
+    "titulo": "A post-Keynesian open economy model of conflict inflation, distribution, employment, and external balance",
+    "autores": "Benjamin Jungmann, Eckhard Hein, Juan Manuel Campana",
+    "fecha": "2026-11-26",
+    "url": "https://doi.org/10.1080/01603477.2026.2737947",
+    "doi": "https://doi.org/10.1080/01603477.2026.2737947",
+    "idioma": "en",
+    "accesoAbierto": false,
+    "fuenteId": "journal-post-keynesian-economics",
+    "fuenteNombre": "Journal of Post Keynesian Economics",
+    "categoria": "Otros",
+    "tipo": "articulo",
+    "openalexId": "https://openalex.org/W7240098175"
   }
 ]
