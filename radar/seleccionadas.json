@@ -180,5 +180,20 @@
     "categoria": "Otros",
     "tipo": "articulo",
     "openalexId": "https://openalex.org/W7240098175"
+  },
+  {
+    "id": "doi:10.1080/01603477.2026.2765204",
+    "titulo": "The impact of industrial policy on structural change and economic growth in a two-sector Kaleckian model",
+    "autores": "Yorihiko Ando, Shinya Fujita, Norio Tokumaru",
+    "fecha": "2026-12-04",
+    "url": "https://doi.org/10.1080/01603477.2026.2765204",
+    "doi": "https://doi.org/10.1080/01603477.2026.2765204",
+    "idioma": "en",
+    "accesoAbierto": true,
+    "fuenteId": "journal-post-keynesian-economics",
+    "fuenteNombre": "Journal of Post Keynesian Economics",
+    "categoria": "Otros",
+    "tipo": "articulo",
+    "openalexId": "https://openalex.org/W7104906233"
   }
 ]
