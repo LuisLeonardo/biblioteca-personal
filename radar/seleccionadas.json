@@ -195,5 +195,20 @@
     "categoria": "Otros",
     "tipo": "articulo",
     "openalexId": "https://openalex.org/W7104906233"
+  },
+  {
+    "id": "doi:10.1080/01603477.2026.2765202",
+    "titulo": "Post Keynesian insights on inflation and segmented labor markets",
+    "autores": "Caio Vinicius Fernandes Vilella",
+    "fecha": "2026-12-17",
+    "url": "https://doi.org/10.1080/01603477.2026.2765202",
+    "doi": "https://doi.org/10.1080/01603477.2026.2765202",
+    "idioma": "en",
+    "accesoAbierto": false,
+    "fuenteId": "journal-post-keynesian-economics",
+    "fuenteNombre": "Journal of Post Keynesian Economics",
+    "categoria": "Otros",
+    "tipo": "articulo",
+    "openalexId": "https://openalex.org/W7252738328"
   }
 ]
